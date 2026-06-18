@@ -1,0 +1,6 @@
+{
+  "name": "OxyDialer",
+  "description": "Minimalist OxygenOS dialer with smart T9 search, 12-button haptic dialpad, built-in silent call recorder, and AI call translation and summarization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
